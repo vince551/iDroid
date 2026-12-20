@@ -199,6 +199,10 @@ before reopening the app (each boot overwrites the log), long-press iDroid's ico
 **Settings** → **Feedback and diagnostics** → **Share logs**. Attach the ZIP to a
 [bug report](https://github.com/tiann/iDroid/issues/new/choose).
 
+## iDroid Lite companion
+
+An independent, ABI-neutral Android companion is being developed alongside the full native engine. It reports device capabilities without pretending that every Android phone can run iOS locally. See [iDroid Lite](docs/idroid-lite.md). The original iDroid app and native engine remain unchanged.
+
 ## Documentation
 
 Want to build iDroid from source, inspect how it works, or contribute?
